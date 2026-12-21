@@ -1,0 +1,51 @@
+.font-big {
+    font-size: 3rem;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.font-md {
+    font-size: 1rem;
+}
+
+.text-light {
+    color: #fff;
+}
+
+
+/* colors */
+:root {
+    --cream: #FAF5Eb;
+    --ivory: #FFFAF2;
+    --terracotta : #8B321C;
+    --orange: #A44325;
+    --dark-brown: #30271F;
+    --muted-brown: #756454;
+    --soft-beige: #E8DDCC;
+    --gold: #E8B86C;
+}
+
+.bg-ivory {
+    background: var(--ivory);
+}
+
+.bg-cream {
+    background: var(--cream);
+}
+
+.text-terracotta {
+    color: var(--terracotta);
+}
+.bg-terracotta {
+    background: var(--terracotta);
+}
+
+.text-gold {
+    color: var(--gold);
+}
+
+.text-beige {
+    color: var(--soft-beige);
+}

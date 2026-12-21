@@ -3,16 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/pre-built.css">
+    <link rel="stylesheet" href="./style/style.css">
     <title>Recipes</title>
 </head>
 <body>
-    <section class="main">
-        <h1>My Recipes</h1>
-        <ul>
-            <li><a href="./Recipes/coconut_rice.html">Coconut Rice</a></li>
-            <li><a href="./Recipes/fried_rice.html">Fried Rice</a></li>
-            <li><a href="./Recipes/eggroll.html">Eggroll</a></li>
-        </ul>
+    <header>
+        <h1 class="logo text-terracotta">Naija Kitchen</h1>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <p class="text-gold">AUTHENTIC NIGERIA CUISINE</p>
+        <p class="font-big">Explore Nigerian Recipes</p>
+        <p class="font-md">Discover delicious traditional meals, made with smiple ingredients and rich flavours</p>
+        <input type="button" class="bg-terracotta text-light" value="Explore recipes">
     </section>
+    <section class="main">
+        <h1 class="font-big">Popular Recipes</h1>
+        <p class="font-md">Choose a recipe to get started</p>
+        <div class="row">
+            <div class="col">
+                <div class="box">
+                    <div class="row">
+                        <div class="img">
+                            <img src="./images/rice.jpeg" alt="coconut-rice">
+                        </div>
+                        <div class="content">
+                            <p class="font-md text-terracotta bold">RICE DISH</p>
+                            <p class="font-big">Coconut Rice</p>
+                            <p class="font-md">A creamy, flavourful rice dish cooked with rich coconut milk.</p>
+                            <a href="./Recipes/coconut_rice.html" class="text-terracotta font-md bold">View recipe</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="row">
+                        <div class="img">
+                            <img src="./images/fried_rice.jpeg" alt="coconut-rice">
+                        </div>
+                        <div class="content">
+                            <p class="font-md text-terracotta bold">RICE DISH</p>
+                            <p class="font-big">Fried Rice</p>
+                            <p class="font-md">Colourful rice tossed with vegetables and aromatic seasoning.</p>
+                            <a href="./Recipes/fried_rice.html" class="text-terracotta font-md bold">View recipe</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="row">
+                        <div class="img">
+                            <img src="./images/eggroll.jpeg" alt="coconut-rice">
+                        </div>
+                        <div class="content">
+                            <p class="font-md text-terracotta bold">SNACK</p>
+                            <p class="font-big">Eggroll</p>
+                            <p class="font-md">A golden, crispy Nigerian snack with a boiled egg centre.</p>
+                            <a href="./Recipes/eggroll.html" class="text-terracotta font-md bold">View recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p class="font-md text-muted-brown">Naija Kitchen. Nigerian Recipes</p>
+    </footer>
 </body>
 </html>
